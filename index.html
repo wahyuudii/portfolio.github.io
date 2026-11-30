@@ -122,6 +122,24 @@ button { border: none; cursor: pointer; font-family: inherit; }
 /* =========================================
    HERO
 ========================================= */
+.port-hero {
+  min-height: 70vh;
+  padding: calc(var(--nav-h) + 60px) clamp(20px,5vw,80px) 60px;
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;background-image: url('ew.png');
+    /* ← ganti dengan nama file gambar kamu */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.port-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.70);
+  z-index: 0;
+}
+   
 #home {
   min-height: 100vh;
   padding-top: var(--nav-h);
